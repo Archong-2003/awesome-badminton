@@ -140,3 +140,6 @@
 
 * [MatchClip-AI](https://github.com/kevin24067/MatchClip-AI) - 运动 / 羽毛球比赛剪辑项目。
   `比赛剪辑` `自动剪辑`
+
+* [Rallysis (羽律)](https://github.com/HanqingLee/rallysis-site) - 离线 iOS 羽毛球回合自动剪辑与赛后单双打站位热图分析应用（[App Store](https://apps.apple.com/app/id6827561191)、[官网](https://rallysis.asia/)）。
+  `ios` `离线处理` `回合剪辑` `球场热图`

@@ -143,3 +143,6 @@ Projects focused on cutting, extracting, filtering, editing or generating highli
 
 * [MatchClip-AI](https://github.com/kevin24067/MatchClip-AI) - Sports / badminton match clipping project.
   `match-clipping` `automatic-editing`
+
+* [Rallysis (羽律)](https://github.com/HanqingLee/rallysis-site) - Offline iOS badminton rally clipper with 0.1s trim, merged highlight export, and on-device singles/doubles court heatmaps ([App Store](https://apps.apple.com/app/id6827561191), [Site](https://rallysis.asia/)).
+  `ios` `offline` `video-clipping` `rally-detection` `court-heatmaps`
